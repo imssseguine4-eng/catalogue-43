@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manda um Salve | Folheto Semanal</title>
+    <meta name="description" content="Fale com a galera do Folheto Semanal. Mande suas dúvidas, dicas ou só um oi. A gente adora trocar uma ideia!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">Folheto Semanal</a>
+            </div>
+            <nav class="main-navigation">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="offers.html">Ofertas</a></li>
+                    <li><a href="about.html">Sobre</a></li>
+                    <li><a href="contact.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <main class="main-content">
+            <div class="page-container">
+                <header class="page-header">
+                    <h1>Manda um Salve pra Gente!</h1>
+                </header>
+                
+                <section class="page-content">
+                    <p>Sua opinião é super importante pra gente! Tem alguma dúvida, uma sugestão de pauta, ou achou uma oferta tão boa que precisa compartilhar? Manda a boa pra gente pelo formulário abaixo.</p>
+                    <p>A gente lê tudo e tenta responder o mais rápido possível. Valeu por fazer parte da comunidade do Folheto Semanal!</p>
+                    
+                    <form action="#" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Seu Nome</label>
+                            <input type="text" id="name" name="name" required placeholder="Ex: João da Silva">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Seu Melhor E-mail</label>
+                            <input type="email" id="email" name="email" required placeholder="Ex: joao.silva@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Qual é a Boa?</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Ex: Dúvida, Sugestão, Elogio">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Sua Mensagem</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Conta tudo pra gente..."></textarea>
+                        </div>
+                        <button type="submit">Enviar Mensagem</button>
+                    </form>
+
+                    <p style="margin-top: 2rem;"><strong>Importante:</strong> Nós somos um blog de dicas e análises. Se você tem dúvidas sobre um produto específico ou uma oferta, o melhor é entrar em contato direto com o supermercado (tipo <a href="https://cataloguethisweek.com/au/coles-catalogue-this-week/">Coles</a>, <a href="https://cataloguethisweek.com/de/aldi-prospekt-nachste-woche-blattern/">ALDI</a>, etc.). A gente não vende nada, só te ajuda a economizar!</p>
+                </section>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3 class="widget-title">Atalhos</h3>
+                <ul class="widget-list">
+                    <li><a href="index.html">Voltar pro Início</a></li>
+                    <li><a href="offers.html">Ver Todas as Ofertas</a></li>
+                    <li><a href="about.html">Qual é a Nossa?</a></li>
+                </ul>
+            </div>
+             <div class="widget-promo">
+                <h4>O Mapa da Mina</h4>
+                <p>Quer ver todos os folhetos em um só lugar? No nosso parceiro, <a href="https://cataloguethisweek.com/">cataloguethisweek.com</a>, você encontra TUDO. É o seu QG da economia!</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="offers.html">Ofertas</a>
+                <a href="about.html">Sobre</a>
+                <a href="contact.html">Contato</a>
+            </div>
+            <div class="copyright">
+                &copy; 2024 cataloguethisweek.com – Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
